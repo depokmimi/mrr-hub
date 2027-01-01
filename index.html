@@ -1,181 +1,71 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Muramsyah Group</title>
-<meta name="description" content="Muramsyah Group — kelompok usaha independen di bidang teknologi, layanan kreatif, dan solusi digital.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#11110f">
+<meta name="description" content="Muramsyah Group — kelompok usaha independen di bidang teknologi, layanan kreatif, dan solusi digital. Berbasis di Depok, Indonesia.">
+<meta property="og:title" content="Muramsyah Group">
+<meta property="og:description" content="Teknologi, kreativitas, dan solusi digital dalam satu ekosistem usaha independen.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mrr.ai.id/">
+<link rel="canonical" href="https://mrr.ai.id/">
+<title>Muramsyah Group | Profil Perusahaan</title>
 <style>
-  * { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
-  :root {
-    --bg:#0b0b0b; --ink:#f2f2f2; --dim:#8f8f8f; --faint:#4a4a4a;
-    --hair:#1e1e1e; --accent:#f5d90a;
-  }
-  html { -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; }
-  body {
-    background:var(--bg); color:var(--ink);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    min-height:100vh;
-  }
-  .wrap { max-width:680px; margin:0 auto; padding:0 22px 56px; }
-
-  /* ---- masthead ---- */
-  .mast { padding:64px 0 10px; }
-  .mast .label {
-    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
-    font-size:11px; letter-spacing:3px; color:var(--dim);
-    display:flex; align-items:center; gap:10px;
-  }
-  .mast .label .sq { width:8px; height:8px; background:var(--accent); flex-shrink:0; }
-  .mast h1 {
-    font-size:clamp(40px,11.5vw,68px); font-weight:800; letter-spacing:.01em; line-height:1.02;
-    margin-top:20px; text-wrap:balance;
-  }
-  .mast h1 .thin { font-weight:300; color:var(--dim); }
-  .mast .desc { margin-top:18px; font-size:14.5px; color:var(--dim); line-height:1.65; text-wrap:pretty; max-width:46ch; }
-  .mast .meta {
-    margin-top:16px; font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
-    font-size:11px; letter-spacing:2px; color:var(--faint);
-    font-variant-numeric:tabular-nums;
-  }
-
-  /* ---- sections ---- */
-  .sec-label {
-    margin:48px 0 0; padding-bottom:12px;
-    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
-    font-size:11px; letter-spacing:3px; color:var(--dim);
-    border-bottom:1px solid var(--hair);
-    display:flex; justify-content:space-between; align-items:baseline;
-  }
-  .sec-label .count { color:var(--faint); }
-
-  /* ---- units ---- */
-  .unit {
-    display:block; padding:22px 4px; text-decoration:none; color:var(--ink);
-    border-bottom:1px solid var(--hair);
-    transition-property:background-color,padding-left;
-    transition-duration:180ms; transition-timing-function:ease-out;
-  }
-  .unit:active { background-color:#131313; }
-  @media(hover:hover){
-    a.unit:hover { background-color:#111111; padding-left:12px; }
-    a.unit:hover .go { transform:translateX(5px); color:var(--accent); }
-  }
-  .unit .top { display:flex; align-items:baseline; gap:14px; }
-  .unit .code {
-    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
-    font-size:11px; letter-spacing:2px; color:var(--accent); white-space:nowrap;
-  }
-  .unit h2 { font-size:20px; font-weight:700; letter-spacing:.01em; flex:1; text-wrap:balance; }
-  .unit .go {
-    font-size:18px; color:var(--faint); flex-shrink:0;
-    transition-property:transform,color;
-    transition-duration:180ms; transition-timing-function:ease-out;
-  }
-  .unit p { margin-top:8px; margin-left:0; font-size:13.5px; color:var(--dim); line-height:1.6; text-wrap:pretty; max-width:52ch; }
-  .unit .tag {
-    display:inline-block; margin-top:10px;
-    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
-    font-size:10px; letter-spacing:2px; color:var(--accent);
-    border:1px solid #3a3413; border-radius:999px; padding:5px 10px; white-space:nowrap;
-  }
-
-  /* ---- contact ---- */
-  .contact a {
-    display:flex; justify-content:space-between; align-items:center; gap:12px;
-    padding:16px 4px; text-decoration:none; color:var(--ink); font-size:15px; font-weight:550;
-    border-bottom:1px solid var(--hair);
-    transition-property:background-color,padding-left;
-    transition-duration:180ms; transition-timing-function:ease-out;
-  }
-  .contact a span:last-child { color:var(--faint); font-size:13px; font-weight:400; text-align:right; }
-  .contact a:active { background-color:#131313; }
-  @media(hover:hover){
-    .contact a:hover { background-color:#111111; padding-left:12px; }
-    .contact a:hover span:last-child { color:var(--accent); }
-  }
-
-  footer { margin-top:52px; display:flex; justify-content:space-between; align-items:baseline; gap:12px;
-    font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:11px; letter-spacing:2px; color:var(--faint); }
-
-  /* ---- entrance ---- */
-  .rise { opacity:0; transform:translateY(14px); animation:rise .6s ease-out forwards; }
-  .rise.d1{animation-delay:.05s} .rise.d2{animation-delay:.12s} .rise.d3{animation-delay:.19s}
-  .rise.d4{animation-delay:.26s} .rise.d5{animation-delay:.33s} .rise.d6{animation-delay:.4s}
-  @keyframes rise { to { opacity:1; transform:none; } }
-  @media (prefers-reduced-motion:reduce){ .rise{opacity:1; transform:none; animation:none;} }
+:root{color-scheme:dark;--bg:#10110f;--surface:#171915;--surface-2:#1b1d19;--ink:#f5f4ef;--muted:#b6b8ae;--gold:#e7c75b;--line:#30332b;--max:1200px;--radius:18px}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.6}a{color:inherit;text-decoration:none}a:focus-visible{outline:2px solid var(--gold);outline-offset:5px;border-radius:4px}button{font:inherit}.wrap{width:min(var(--max),calc(100% - 64px));margin:auto}.skip{position:fixed;top:8px;left:8px;transform:translateY(-160%);padding:10px 16px;background:var(--gold);color:#111;z-index:20}.skip:focus{transform:translateY(0)}
+header{position:sticky;top:0;z-index:10;background:rgba(16,17,15,.95);border-bottom:1px solid var(--line);backdrop-filter:blur(18px)}.header-inner{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:32px}.brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:-.04em;line-height:1.05;font-size:20px;white-space:nowrap}.brandmark{display:grid;place-items:center;background:var(--gold);color:#171710;border-radius:8px;width:42px;height:42px;font-size:13px;font-weight:900;letter-spacing:-.06em}.brand strong{display:block}.brand small{display:block;color:var(--muted);font-size:10px;font-weight:650;letter-spacing:.18em;margin-top:5px}.nav{display:flex;align-items:center;gap:30px}.nav a{font-size:13px;font-weight:650;color:var(--muted);white-space:nowrap}.nav a:hover{color:var(--ink)}.nav .nav-contact{border:1px solid #55513a;border-radius:7px;color:var(--gold);padding:9px 15px}.nav .nav-contact:hover{background:var(--gold);color:#111}
+.hero{min-height:560px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr);align-items:center;gap:55px;padding-top:86px;padding-bottom:86px}.eyebrow{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.19em;text-transform:uppercase;font-weight:750;color:var(--gold);margin:0 0 22px}.eyebrow::before{content:"";width:24px;height:2px;background:var(--gold);flex-shrink:0}.hero h1{font-size:clamp(44px,6.8vw,91px);line-height:.98;letter-spacing:-.067em;margin:0;max-width:740px;font-weight:760;text-wrap:balance}.hero h1 span{color:var(--gold)}.hero p.lede{max-width:540px;color:var(--muted);font-size:clamp(16px,1.8vw,19px);line-height:1.75;margin:28px 0 32px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;justify-content:center;gap:16px;padding:13px 20px;min-height:50px;font-size:14px;font-weight:750;border-radius:8px;border:1px solid var(--line);transition:background-color .18s,color .18s,border-color .18s}.btn.primary{background:var(--gold);border-color:var(--gold);color:#171710}.btn.primary:hover{background:#f5dc87;border-color:#f5dc87}.btn.secondary:hover{border-color:var(--gold);color:var(--gold)}
+.hero-panel{min-height:362px;position:relative;overflow:hidden;padding:35px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--line);border-radius:var(--radius);background:radial-gradient(ellipse at 90% 0%,rgba(231,199,91,.16),transparent 53%),linear-gradient(140deg,#1d201b,#11130f 80%)}.hero-panel::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.28;background-image:linear-gradient(90deg,#5c5b453b 1px,transparent 1px),linear-gradient(#5c5b453b 1px,transparent 1px);background-size:28px 28px;mask-image:linear-gradient(#000,transparent 95%)}.hero-panel>*{position:relative}.panel-name{color:var(--muted);font-weight:650;font-size:12px;letter-spacing:.17em;text-transform:uppercase}.panel-title{font-size:clamp(50px,7.7vw,100px);font-weight:800;letter-spacing:-.095em;line-height:.9;color:var(--gold);margin:30px 0;white-space:nowrap}.panel-bottom{display:flex;align-items:end;justify-content:space-between;gap:16px;border-top:1px solid #4b4b39;padding-top:19px;font-size:13px}.panel-bottom span{color:var(--muted)}.panel-bottom strong{display:block;color:var(--ink);font-size:16px}.panel-bottom .region{text-align:right}
+.facts{border-block:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);gap:0}.fact{padding:23px 28px;border-right:1px solid var(--line)}.fact:first-child{padding-left:0}.fact:last-child{border-right:none}.fact strong{display:block;font-size:25px;font-weight:720;line-height:1.25;letter-spacing:-.045em}.fact span{display:block;color:var(--muted);font-size:13px;margin-top:3px}.section{padding:90px 0;scroll-margin-top:10px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:40px;margin-bottom:35px}.section-head h2,.about h2,.contact h2{margin:0;font-size:clamp(32px,4.5vw,55px);line-height:1.08;letter-spacing:-.045em;text-wrap:balance}.section-head p:not(.eyebrow){max-width:450px;margin:0;color:var(--muted);font-size:15px}.unit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.unit{display:flex;flex-direction:column;min-height:252px;padding:28px;border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);transition:background-color .2s,border-color .2s,transform .2s}.unit-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:30px}.category{font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--gold)}.arrow{display:grid;place-items:center;width:40px;height:40px;background:#252820;border:1px solid #383c32;border-radius:50%;font-size:20px;line-height:1;color:var(--gold);flex-shrink:0;transition:background-color .2s,color .2s}.unit h3{margin:0;font-size:clamp(23px,3vw,30px);letter-spacing:-.035em;line-height:1.2}.unit p{color:var(--muted);margin:12px 0 0;max-width:52ch;font-size:15px;line-height:1.65}.unit.ai{grid-column:1/-1;min-height:190px;background:linear-gradient(115deg,#22251c,var(--surface));}.unit.ai .unit-top{margin-bottom:20px}.status{color:var(--gold);font-size:11px;font-weight:700;border:1px solid #635b35;border-radius:99px;padding:6px 12px;white-space:nowrap}.unit.ai p{max-width:62ch}@media(hover:hover){a.unit:hover{transform:translateY(-3px);background:var(--surface-2);border-color:#776a3d}a.unit:hover .arrow{background:var(--gold);color:#171710}}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding:55px 0;border-block:1px solid var(--line);align-items:start}.about-copy{font-size:16px;color:var(--muted);margin-top:0;line-height:1.8}.founder{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:20px 0 0;margin-top:20px;border-top:1px solid var(--line)}.founder .role{font-size:12px;color:var(--gold);display:block;font-weight:700}.founder strong{display:block;font-size:17px;line-height:1.25;margin-top:5px}.founder a{font-size:13px;color:var(--gold);font-weight:700;white-space:nowrap}.contact{padding:86px 0;display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.contact p:not(.eyebrow){color:var(--muted);margin:16px 0 0}.contact-links{border-top:1px solid var(--line)}.contact-link{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 0;border-bottom:1px solid var(--line);font-weight:650;font-size:15px}.contact-link small{color:var(--muted);font-size:13px;font-weight:500}.contact-link span:last-child{color:var(--gold);font-size:20px}.contact-link:hover small{color:var(--gold)}.contact-info{flex:1;min-width:0;overflow-wrap:anywhere}.contact-info small{display:block;margin-top:3px}
+footer{border-top:1px solid var(--line)}.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:24px 0;color:var(--muted);font-size:12px}.footer-inner a{color:var(--gold);font-weight:650}
+@media(max-width:900px){.wrap{width:calc(100% - 48px)}.hero{gap:28px;padding-block:62px;min-height:auto}.hero-panel{min-height:320px;padding:24px}.section{padding:65px 0}.contact{gap:30px}.about{gap:35px}.nav{gap:15px}}
+@media(max-width:680px){html{scroll-padding-top:120px}.wrap{width:calc(100% - 36px)}.header-inner{flex-wrap:wrap;gap:12px;padding:13px 0 12px;min-height:auto}.brandmark{width:35px;height:35px;font-size:12px}.brand{font-size:17px}.brand small{font-size:9px}.nav{width:100%;justify-content:space-between;gap:8px}.nav a{font-size:12px}.nav .nav-contact{padding:5px 10px}.hero{grid-template-columns:1fr;gap:30px;padding-block:48px}.hero h1{font-size:clamp(43px,11vw,67px)}.hero p.lede{margin:20px 0 24px}.hero-panel{min-height:235px;padding:22px}.panel-title{font-size:76px;margin:24px 0}.panel-bottom{font-size:11px}.panel-bottom strong{font-size:14px}.facts{grid-template-columns:1fr 1fr 1fr}.fact{padding:17px 10px}.fact:last-child{padding-right:0}.fact strong{font-size:19px}.fact span{font-size:11px;line-height:1.3}.section{padding:55px 0}.section-head{display:block;margin-bottom:25px}.section-head p:not(.eyebrow){margin-top:13px}.unit-grid{grid-template-columns:1fr;gap:12px}.unit{min-height:0;padding:22px}.unit-top{margin-bottom:18px}.unit.ai{min-height:0}.about{grid-template-columns:1fr;gap:20px;padding:42px 0}.contact{grid-template-columns:1fr;gap:25px;padding:50px 0}.footer-inner{flex-wrap:wrap}.eyebrow{margin-bottom:16px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="wrap">
-
-  <header class="mast">
-    <div class="label rise d1"><span class="sq"></span>MURAMSYAH GROUP</div>
-    <h1 class="rise d2">Muramsyah <span class="thin">Group</span></h1>
-    <p class="desc rise d3">Kelompok usaha independen yang bergerak di bidang teknologi, layanan kreatif, dan solusi digital. Setiap unit usaha dikembangkan dan dioperasikan secara mandiri.</p>
-    <div class="meta rise d3">EST. 2020 · DEPOK, INDONESIA</div>
-  </header>
-
-  <div class="sec-label rise d4"><span>UNIT USAHA</span><span class="count">05</span></div>
-  <nav>
-    <a class="unit rise d4" href="https://pendapatan.mrr.ai.id">
-      <div class="top">
-        <span class="code">MRR·DGT</span>
-        <h2>Catat Pendapatan</h2>
-        <span class="go">→</span>
-      </div>
-      <p>Aplikasi pencatatan pemasukan dan pengeluaran harian untuk mitra pengemudi ojek online, lengkap dengan rekap otomatis.</p>
-    </a>
-    <a class="unit rise d5" href="https://portofolio.mrr.ai.id">
-      <div class="top">
-        <span class="code">MRR·CRT</span>
-        <h2>Studio Kreatif</h2>
-        <span class="go">→</span>
-      </div>
-      <p>Layanan fotografi dan videografi — portrait, street, dan dokumentasi acara.</p>
-    </a>
-    <a class="unit rise d5" href="https://galeri.mrr.ai.id">
-      <div class="top">
-        <span class="code">MRR·CLD</span>
-        <h2>Galeri Cloud</h2>
-        <span class="go">→</span>
-      </div>
-      <p>Platform arsip dan berbagi file berbasis cloud dengan akses terkontrol.</p>
-    </a>
-    <a class="unit rise d5" href="https://pebiskitchen.my.id">
-      <div class="top">
-        <span class="code">MRR·FNB</span>
-        <h2>Pebi's Kitchen</h2>
-        <span class="go">→</span>
-      </div>
-      <p>Kuliner pre-order: dimsum mentai &amp; ceker mercon, 100% halal. Dapur di Sawangan, Depok.</p>
-    </a>
-    <div class="unit rise d6">
-      <div class="top">
-        <span class="code">MRR·AI</span>
-        <h2>Solusi AI</h2>
-      </div>
-      <p>Asisten AI pribadi yang beroperasi 24 jam di infrastruktur sendiri.</p>
-      <span class="tag">SEGERA HADIR</span>
+<a href="#main" class="skip">Lewati ke konten</a>
+<header>
+  <div class="wrap header-inner">
+    <a class="brand" href="#beranda" aria-label="Muramsyah Group, Beranda"><span class="brandmark" aria-hidden="true">MRR</span><span><strong>Muramsyah</strong><small>GROUP</small></span></a>
+    <nav class="nav" aria-label="Navigasi utama"><a href="#beranda">Beranda</a><a href="#unit-usaha">Unit usaha</a><a href="#tentang">Tentang</a><a class="nav-contact" href="#kontak">Kontak</a></nav>
+  </div>
+</header>
+<main id="main">
+  <section id="beranda" class="hero wrap" aria-labelledby="hero-title">
+    <div>
+      <p class="eyebrow">Muramsyah Group</p>
+      <h1 id="hero-title">Membangun solusi.<br><span>Menciptakan nilai.</span></h1>
+      <p class="lede">Kelompok usaha independen yang mengembangkan teknologi, layanan kreatif, dan solusi digital untuk kebutuhan sehari-hari.</p>
+      <div class="actions"><a href="#unit-usaha" class="btn primary">Jelajahi unit usaha <span aria-hidden="true">↗</span></a><a href="#kontak" class="btn secondary">Hubungi kami</a></div>
     </div>
-  </nav>
-
-  <section class="contact rise d6">
-    <div class="sec-label"><span>PENDIRI</span></div>
-    <a href="https://muramsyah.github.io/"><span>Muhamad Ramdhani Rachmansyah</span><span>Lihat CV →</span></a>
+    <div class="hero-panel" aria-label="Identitas Muramsyah Group, berdiri sejak 2020 di Depok, Indonesia">
+      <span class="panel-name">Muramsyah Group</span>
+      <div class="panel-title" aria-hidden="true">MRR<span style="color:#f5f4ef">.</span></div>
+      <div class="panel-bottom"><div><span>Berdiri sejak</span><strong>2020</strong></div><div class="region"><span>Berbasis di</span><strong>Depok, Indonesia</strong></div></div>
+    </div>
   </section>
-
-  <section class="contact rise d6">
-    <div class="sec-label"><span>KONTAK BISNIS</span></div>
-    <a href="mailto:me@muramsyah.biz.id"><span>Email</span><span>me@muramsyah.biz.id →</span></a>
-    <a href="https://wa.me/6285811053787"><span>WhatsApp</span><span>0858 1105 3787 →</span></a>
-    <a href="https://instagram.com/muramsyah"><span>Instagram</span><span>@muramsyah →</span></a>
+  <div class="wrap facts" aria-label="Ringkasan perusahaan">
+    <div class="fact"><strong>5</strong><span>Unit usaha</span></div><div class="fact"><strong>2020</strong><span>Tahun berdiri</span></div><div class="fact"><strong>Indonesia</strong><span>Basis operasional</span></div>
+  </div>
+  <section id="unit-usaha" class="wrap section" aria-labelledby="units-title">
+    <div class="section-head"><div><p class="eyebrow">Portofolio</p><h2 id="units-title">Unit usaha kami</h2></div><p>Beragam layanan dan produk dalam satu kelompok usaha, dikembangkan dan dioperasikan secara mandiri.</p></div>
+    <div class="unit-grid"><a class="unit" href="https://pendapatan.mrr.ai.id"><div class="unit-top"><span class="category">Teknologi digital</span><span class="arrow" aria-hidden="true">↗</span></div><h3>Catat Pendapatan</h3><p>Aplikasi pencatatan pemasukan dan pengeluaran harian untuk mitra pengemudi ojek online, lengkap dengan rekap otomatis.</p></a>
+<a class="unit" href="https://portofolio.mrr.ai.id"><div class="unit-top"><span class="category">Layanan kreatif</span><span class="arrow" aria-hidden="true">↗</span></div><h3>Studio Kreatif</h3><p>Layanan fotografi dan videografi untuk portrait, street, dan dokumentasi acara.</p></a>
+<a class="unit" href="https://galeri.mrr.ai.id"><div class="unit-top"><span class="category">Layanan cloud</span><span class="arrow" aria-hidden="true">↗</span></div><h3>Galeri Cloud</h3><p>Platform arsip dan berbagi file berbasis cloud dengan akses terkontrol.</p></a>
+<a class="unit" href="https://pebiskitchen.my.id"><div class="unit-top"><span class="category">Kuliner</span><span class="arrow" aria-hidden="true">↗</span></div><h3>Pebi’s Kitchen</h3><p>Kuliner pre-order: dimsum mentai dan ceker mercon, 100% halal. Dapur di Sawangan, Depok.</p></a>
+      <article class="unit ai"><div class="unit-top"><span class="category">Kecerdasan buatan</span><span class="status">Segera hadir</span></div><h3>Solusi AI</h3><p>Asisten AI pribadi yang beroperasi 24 jam di infrastruktur sendiri.</p></article>
+    </div>
   </section>
-
-  <footer class="rise d6">
-    <span>© 2026 MURAMSYAH GROUP</span><span>MRR.AI.ID</span>
-  </footer>
-
-</div>
+  <section id="tentang" class="wrap about" aria-labelledby="about-title"><div><p class="eyebrow">Tentang perusahaan</p><h2 id="about-title">Independen dalam berkarya.</h2></div><div><p class="about-copy">Muramsyah Group menyatukan unit usaha di bidang teknologi, layanan kreatif, dan solusi digital. Setiap unit dikembangkan dan dioperasikan secara mandiri.</p><div class="founder"><div><span class="role">Pendiri</span><strong>Muhamad Ramdhani Rachmansyah</strong></div><a href="https://muramsyah.github.io/">Lihat CV <span aria-hidden="true">↗</span></a></div></div></section>
+  <section id="kontak" class="wrap contact" aria-labelledby="contact-title"><div><p class="eyebrow">Kontak bisnis</p><h2 id="contact-title">Mari terhubung.</h2><p>Hubungi kami untuk informasi layanan, pertanyaan, atau peluang kerja sama.</p></div><div class="contact-links">
+  <a class="contact-link" href="mailto:me@mrr.ai.id"><div class="contact-info">Email<small>me@mrr.ai.id</small></div><span aria-hidden="true">↗</span></a>
+  <a class="contact-link" href="https://wa.me/6285811053787"><div class="contact-info">WhatsApp<small>Mulai percakapan</small></div><span aria-hidden="true">↗</span></a>
+  <a class="contact-link" href="https://instagram.com/muramsyah"><div class="contact-info">Instagram<small>@muramsyah</small></div><span aria-hidden="true">↗</span></a>
+  </div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© 2027 Muramsyah Group.</span><a href="#beranda">MRR.AI.ID <span aria-hidden="true">↑</span></a></div></footer>
 </body>
 </html>
